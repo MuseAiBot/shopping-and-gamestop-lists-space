@@ -1,5 +1,7 @@
 # Shopping and GameStop Lists — Space Backup
 
+![shopping-and-gamestop-lists-space](assets/hero.svg)
+
 Backup snapshot of the Muse space **Shopping and GameStop Lists** (slug: `shopping-and-gamestop-lists`), saved **Dec 10, 2026**, in case the space is lost.
 
 ## What this repo holds
