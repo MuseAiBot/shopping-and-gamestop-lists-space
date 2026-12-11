@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: shopping-and-gamestop-lists-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backup snapshot of the Muse space 'Shopping and GameStop Lists' (slug shopping-and-gamestop-lists): combined Walmart shopping list and GameStop PS4 games list."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/shopping-and-gamestop-lists-space"
+url: "https://museaibot.github.io/shopping-and-gamestop-lists-space/"
+license: MIT
+keywords:
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
+  - museaichat
+  - museaicodes
+  - museaimeta
+  - museaimodel
