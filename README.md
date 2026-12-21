@@ -1,3 +1,5 @@
+> Status: BACKUP SNAPSHOT, saved Dec 10, 2026 unless README says otherwise. Not live canonical.
+
 # Shopping and GameStop Lists — Space Backup
 
 ![shopping-and-gamestop-lists-space](assets/hero.svg)
